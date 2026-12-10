@@ -1,0 +1,8 @@
+diff --git a/src/termwidgetholder.cpp b/src/termwidgetholder.cpp
+index 572c115..7d2c9ba 100644
+--- a/src/termwidgetholder.cpp
++++ b/src/termwidgetholder.cpp
+@@ -347,2 +347,3 @@ TermWidget * TermWidgetHolder::split(TermWidget *term, Qt::Orientation orientati
+     TermWidget * w = newTerm(cfg);
++    w->impl()->setTerminalFont(term->impl()->getTerminalFont());
+     s->insertWidget(1, w);

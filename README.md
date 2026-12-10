@@ -8,4 +8,3 @@ Aquí guardo los arreglos y las pruebas que me han funcionado al usar máquinas 
 - [Ciberseguridad](./cysec/README.md)
 - [Windows](./windows/README.md)
 - [Nube](./cloud/README.md)
-- [Desarrollo](./developer/README.md)

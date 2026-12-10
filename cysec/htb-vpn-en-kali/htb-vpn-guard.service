@@ -1,0 +1,13 @@
+[Unit]
+Description=Bloquea destinos de HTB fuera del túnel
+After=local-fs.target nftables.service
+Before=network-pre.target openvpn-client@htb-starting-point.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/sbin/nft -f /etc/htb-vpn/guard.nft
+ExecStop=/usr/sbin/nft delete table inet htb_vpn_guard
+
+[Install]
+WantedBy=multi-user.target

@@ -5,6 +5,5 @@ Aquí guardo los arreglos y las pruebas que me han funcionado al usar máquinas 
 ## Índice
 
 - [Máquinas virtuales](./vm/README.md)
-- [Ciberseguridad](./cysec/README.md)
 - [Windows](./windows/README.md)
 - [Nube](./cloud/README.md)
